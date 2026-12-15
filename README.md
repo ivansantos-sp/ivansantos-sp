@@ -7,7 +7,7 @@ Transformo dados, processos e necessidades de negócio em informações estraté
 
 Minha trajetória profissional conecta indústria, planejamento, gestão operacional, Business Intelligence e análise de negócios. Ao longo dessa jornada, venho desenvolvendo uma visão integrada entre processos, tecnologia e resultados, buscando simplificar rotinas, melhorar indicadores e apoiar decisões mais assertivas.
 
-Atualmente, atuo na **Ekantika Consultoria**, ampliando minha experiência em análise de negócios e desenvolvendo continuamente minhas competências em dados, tecnologia e melhoria de processos.
+Ultima atuação foi como PJ, na **Ekantika Consultoria**, onde pude ampliar minha experiência em análise de negócios e desenvolvendo continuamente minhas competências em dados, tecnologia e melhoria de processos.
 
 ---
 
